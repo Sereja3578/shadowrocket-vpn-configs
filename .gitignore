@@ -20,3 +20,6 @@ sr_ru_geo.conf
 *.bak
 *.tmp
 *.log
+
+# Local troubleshooting history
+/LOCAL_NOTES.md
