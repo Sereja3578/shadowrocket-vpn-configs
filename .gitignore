@@ -4,6 +4,7 @@
 *.db
 *.archive
 *.model
+shadowrocket.sync.plist
 Modules/
 Script/
 
